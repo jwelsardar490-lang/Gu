@@ -1,0 +1,1 @@
+javascript:(()=>{window.RA_RGB_TEST_MODE=true;window.RA_RGB_RANDOM_SIGNAL=true;const s=document.createElement('script');s.src='https://YOUR-RENDER-SERVICE.onrender.com/ra-rgb.js';s.onload=()=>s.remove();s.onerror=()=>alert('RA RGB loading failed');document.documentElement.appendChild(s)})();
